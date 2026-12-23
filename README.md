@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Jos%C3%A9%20BERNARDO&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=R%26D%20Project%20Manager%20%C2%B7%20Robotics%20%26%20Embedded%20AI&descSize=18&descAlignY=60" alt="José BERNARDO — R&D Project Manager · Robotics & Embedded AI" width="100%"/>
+<img src="./banner.svg" alt="José BERNARDO — R&D Project Manager · Robotics & Embedded AI" width="100%"/>
 
 **I lead robotics and embedded-AI innovation projects from concept to test bench —**
 **simulation, perception, control and hardware integration.**
@@ -40,45 +40,51 @@
 </tr>
 </table>
 
-## 📌 Featured projects
+## 📌 Projects you can open
 
 <table>
 <tr>
 <td width="33%" valign="top">
 
-### 🦾 Sim-to-real pick-and-place
-Gazebo digital twin vs the real myCobot 320 Pi — ROS 2 manipulation, compared on the physical arm.
+### 🦾 [Robot arm simulation](https://github.com/ABMI-software/Robot5A-Simulation)
+Pick-and-place in Gazebo with ROS 2 Humble and MoveIt 2. A camera and ArUco markers locate the arm and the objects.
 
-<!-- TODO: repository link -->
-`coming soon`
-
-</td>
-<td width="33%" valign="top">
-
-### 🎯 6-DoF pose estimation
-ArUco markers and camera calibration (intrinsics/extrinsics) for marker-based pose recovery with OpenCV.
-
-<!-- TODO: repository link -->
-`coming soon`
+`team project at ABMI`
 
 </td>
 <td width="33%" valign="top">
 
-### ⚡ Edge AI on Jetson
-Camera streaming and on-device inference on an NVIDIA Jetson Orin Nano.
+### ✋ [Hand-controlled LeRobot](https://github.com/ABMI-software/hand_controlLerobot)
+Drive an SO-101 robot arm with your hand, through a webcam and hand tracking.
 
-<!-- TODO: repository link -->
-`coming soon`
+`team project at ABMI` · `open-source base`
+
+</td>
+<td width="33%" valign="top">
+
+### 📊 [Financial assistant](https://github.com/jbernardo6u/Financial_assistant)
+Reads company financial data and shows it in a dashboard. Django backend, React frontend.
+
+`personal project`
 
 </td>
 </tr>
 </table>
 
+## 🎬 FalandoAI — AI tools, tested for real
+
+I make short videos in French about Claude Code, agents and free AI tools.
+Most of them come with a free written guide: links, commands and steps to copy.
+
+<a href="https://falandoai.pages.dev"><img src="https://img.shields.io/badge/Free_guides-80_guides-F5B942?style=for-the-badge&labelColor=0E1116" alt="80 free guides, in French"/></a>
+<a href="https://www.youtube.com/@falandoAI_jb"><img src="https://img.shields.io/badge/YouTube-falandoAI-FF0000?logo=youtube&logoColor=white&style=for-the-badge" alt="YouTube"/></a>
+<a href="https://linktr.ee/falandoainews"><img src="https://img.shields.io/badge/All_my_links-Linktree-43E55E?logo=linktree&logoColor=white&style=for-the-badge" alt="All my links"/></a>
+
 ## 🛠️ Tech stack
 
 | Domain | Tools |
 |---|---|
-| **Robotics** | ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-F58113) |
+| **Robotics** | ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=white) ![Gazebo](https://img.shields.io/badge/Gazebo-F58113) ![MoveIt 2](https://img.shields.io/badge/MoveIt_2-1F4E79) |
 | **Vision & AI** | ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-76B900?logo=nvidia&logoColor=white) |
 | **Embedded** | ![NVIDIA Jetson](https://img.shields.io/badge/NVIDIA_Jetson-76B900?logo=nvidia&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-5A9E2F) |
 | **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?logo=cplusplus&logoColor=white) |
@@ -109,9 +115,3 @@ Camera streaming and on-device inference on an NVIDIA Jetson Orin Nano.
 
 Open to conversations about robotics R&D, sim-to-real, computer vision and edge AI.
 The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/jose-bernardo-rd-pm/).
-
-<!-- Optional GitHub stats card — uncomment to enable:
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=jbernardo6u&show_icons=true&hide_border=true" alt="GitHub stats"/></p>
--->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=90&section=footer" width="100%" alt=""/>
